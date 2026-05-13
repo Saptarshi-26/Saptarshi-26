@@ -42,6 +42,8 @@ Gradient Descent • Feature Scaling
 - ✅ 500+ DSA problems — LeetCode & GFG
 - ✅ GFG 160 Days Challenge completed
 - ✅ HackerRank Java — Gold Badge
+- - 🔗 [LeetCode](https://leetcode.com/u/saptarshiok26/)
+- 🔗 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/saptarshiok26)
 
 ---
 
