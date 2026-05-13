@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Saptarshi 👋
 
-<!--
-**Saptarshi-26/Saptarshi-26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CS @ Amity University, Kolkata (2024–2028)  
+☕ Java Developer | Concurrent Systems | DSA Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+**Languages:** Java, Python, C  
+
+**Java Core:**  
+Multithreading • Executor Framework • ReentrantLock  
+Deadlock Avoidance • Java Streams • Lambda Expressions  
+Functional Programming • Collections Framework  
+
+**DSA:**  
+Arrays • Linked Lists • Trees • Graphs  
+Dynamic Programming • Recursion • Backtracking  
+Sliding Window • Hashing  
+
+**Machine Learning:**  
+Linear Regression • Logistic Regression  
+Gradient Descent • Feature Scaling  
+
+**Tools:** Git • GitHub
+
+---
+
+## 🚀 Projects
+
+- 🔒 **Thread-Safe Banking System** — Concurrent fund transfers  
+  using ReentrantLock + tryLock() deadlock avoidance  
+- 📚 **Library Management System** — OOP-based console app  
+- 🧠 **Custom ArrayList & HashMap** — Built from scratch  
+- 📈 **House Price Predictor** — Linear Regression without ML libs  
+
+---
+
+## 📊 Achievements
+
+- ✅ 500+ DSA problems — LeetCode & GFG
+- ✅ GFG 160 Days Challenge completed
+- ✅ HackerRank Java — Gold Badge
+
+---
+
+## 🌱 Currently Learning
+Spring Boot | Backend Development | Open Source (GSSoC)
